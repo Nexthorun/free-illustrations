@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
+<title id="t">Nexthorun — Free SVG illustrations</title><desc id="d">Conceptual landscape and web design artwork in turquoise and navy.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#1c3243"/></linearGradient></defs>
+<rect width="1200" height="400" rx="24" fill="url(#bg)"/>
+<rect x="55" y="56" width="55" height="5" rx="2.5" fill="#40dfc1"/>
+<g font-family="Arial,sans-serif"><text x="55" y="94" font-size="19" font-weight="700" letter-spacing="5" fill="#40dfc1">NEXTHORUN</text><text x="55" y="166" font-size="58" font-weight="700" fill="#f8fafc">Free SVG</text><text x="55" y="231" font-size="58" font-weight="700" fill="#f8fafc">illustrations</text><text x="57" y="285" font-size="25" fill="#b7cbd8">Scalable artwork for digital projects</text><text x="57" y="342" font-size="19" fill="#40dfc1">nexthorun.com</text></g>
+<rect x="735" y="62" width="395" height="275" rx="23" fill="#203546" stroke="#416170" stroke-width="2"/>
+<rect x="755" y="82" width="355" height="235" rx="15" fill="#142638"/>
+<circle cx="1023" cy="139" r="32" fill="#f7c978"/>
+<path d="M755 263 854 151 955 263Z" fill="#49788a"/><path d="m854 151 39 44-39-12-25 13z" fill="#d7f3f0"/>
+<path d="m850 277 123-118 137 118v40H755v-30z" fill="#267f83"/>
+<path d="M755 282q94-58 180 0t175-3v38H755z" fill="#40dfc1"/>
+<path d="M755 302q115-35 190 0t165-7v22H755z" fill="#208f8b"/>
+<g fill="#c7e2e8"><rect x="781" y="112" width="80" height="10" rx="5"/><rect x="781" y="131" width="55" height="8" rx="4"/></g>
+<g fill="none" stroke="#40dfc1" stroke-width="2"><path d="M718 61v-19h19 M1128 42h19v19 M718 338v19h19 M1128 357h19v-19"/></g>
+</svg>
